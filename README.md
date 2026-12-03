@@ -8,13 +8,15 @@ Connect your AI tools to [Glide](https://www.glideapps.com)'s official MCP serve
 
 ## What you can do
 
-The server exposes Glide's full MCP tool surface, including:
+Version 2 of the server gives your AI tool a small set of broad tools, plus a `load` tool that hands it Glide's skills and instructions as it needs them. You can:
 
-- **Projects** — create, list, and manage GlideOS projects
-- **Apps** — publish, promote, roll back, and manage app access and domains
-- **Data** — query and modify app databases, ingest data sources, manage backups
-- **Workflows** — run workflows, manage schedules, webhooks, and triggers
-- **Files & code** — read, write, and search project files; run backend code
+- **Projects** — create, list, search, rename, and delete GlideOS projects
+- **Build apps** — scaffold an app, write its code, preview the build, and check runtime errors
+- **Apps** — publish, promote, roll back, and manage app access, icon, color, address, and custom domains
+- **Data** — query and change the project's database, manage backups, and import spreadsheets and CSVs into tables
+- **Workflows** — run workflows and watch their runs; start them from a schedule, a webhook, a table change, an app event, or a connected service
+- **Integrations** — find actions in outside services such as Slack, Gmail, and Google Sheets
+- **Files & code** — read, write, search, and move project files; see their history and restore earlier versions; run backend code
 
 Ask your AI tool things like:
 
@@ -117,7 +119,7 @@ Then restart Gemini CLI.
 
 ### ChatGPT
 
-In **Settings → Connectors**, add a custom connector with the URL `https://mcp.glideapps.dev/mcp` (requires a ChatGPT plan with connector support).
+Turn on **Developer mode** in ChatGPT, then add a connector with the URL `https://mcp.glideapps.dev/mcp` and choose **OAuth** as the authentication method.
 
 ## Repository layout
 
