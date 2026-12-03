@@ -7,15 +7,18 @@ alwaysApply: false
 
 These conventions apply when using the `glide` MCP server tools.
 
-## Before writing app code
+## Load skills first
 
-Read the app-building contract resource at `glideos://guidance/app-building-contract` before writing or modifying GlideOS application code. It is the canonical contract for how GlideOS apps are structured and must be followed.
+The server hands out its guidance through the `load` tool. Name everything you need in one call.
 
-Additional in-depth GlideOS skills and capability guidance are available as MCP resources on this server. Read the relevant resources before doing work they govern.
+- Before building or changing a GlideOS app, load the `freeform` skill. It is the brief for how GlideOS apps are structured and must be followed.
+- Load other skills before the work they cover: `data` before a table or query, `auth` for sign-in or per-user data, `ai` for model calls, `workflows` for scheduled or background jobs, `integrations` for an outside service, and `components` for form-control props.
+- Tools that take an `action` (`app`, `database`, `spreadsheet`, `integration`, `workflow`, `trigger`, `history`, `auth`, and the read-only `*_read` versions) describe their actions through `load`. Load a tool before first calling it.
+- After changing app code, call `preview` and fix everything it reports, then check `runtime_errors`.
 
 ## Projects
 
-Most tools operate on a project. If the user has not identified a project, list their projects first and confirm which one to work in before making changes.
+Most tools operate on a project. If the user has not identified a project, list or search their projects first and confirm which one to work in before making changes.
 
 ## Authentication
 
@@ -23,4 +26,4 @@ Signing in happens through Glide's OAuth flow the first time a tool is used. The
 
 ## Destructive operations
 
-Deleting apps, dropping tables, restoring backups, and rolling back releases affect live user data. Confirm the target and the intent with the user before running them.
+Deleting apps or projects, dropping tables or deleting rows, restoring backups, and rolling back releases affect live user data. Confirm the target and the intent with the user before running them.
