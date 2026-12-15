@@ -3,7 +3,7 @@
 Connect your AI tools to [Glide](https://www.glideapps.com)'s official MCP server and build, manage, and operate GlideOS apps, data, and workflows — from Claude, Cursor, VS Code, Codex, OpenCode, Gemini CLI, ChatGPT, or any MCP client.
 
 - **Endpoint:** `https://mcp.glideapps.dev/mcp` (Streamable HTTP)
-- **Authentication:** OAuth 2.1 — sign in with your Glide account when your client prompts you; no API keys to manage. Access requires a [Glide plan](https://www.glideapps.com/pricing) that includes the MCP server feature.
+- **Authentication:** OAuth 2.1 — sign in with your Glide account when your client prompts you; no API keys to manage.
 - **Documentation:** https://www.glideapps.com/docs/os/mcp
 
 ## What you can do
