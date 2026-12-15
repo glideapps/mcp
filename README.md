@@ -121,6 +121,22 @@ Then restart Gemini CLI.
 
 Turn on **Developer mode** in ChatGPT, then add a connector with the URL `https://mcp.glideapps.dev/mcp` and choose **OAuth** as the authentication method.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=glide&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.glideapps.dev%2Fmcp%22%7D)
+
+Or add to `~/.kiro/settings/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "glide": {
+      "url": "https://mcp.glideapps.dev/mcp"
+    }
+  }
+}
+```
+
 ## Repository layout
 
 This repo packages the same MCP server for several agent ecosystems:
@@ -179,6 +195,7 @@ To ship a plugin update after this repo changes, bump the pinned `sha` in that e
 
 - Glide documentation: https://www.glideapps.com/docs
 - Product questions and account help: https://www.glideapps.com/support
+- Privacy policy: https://www.glideapps.com/legal/glide-os/privacy
 - Bugs in the Cursor plugin, Grok Build plugin, Gemini CLI extension, or Agent Plugin manifests, or errors in this README: open an issue on this repository
 
 ## License
