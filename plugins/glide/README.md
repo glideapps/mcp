@@ -31,7 +31,7 @@ Install **Glide** from Grok Build's plugin marketplace ([`xai-org/plugin-marketp
 }
 ```
 
-Auth is OAuth 2.1 against Glide. The client prompts for Glide sign-in when the plugin connects — there are no API keys to manage. Access requires a [Glide plan](https://www.glideapps.com/pricing) that includes the MCP server feature.
+Auth is OAuth 2.1 against Glide. The client prompts for Glide sign-in when the plugin connects — there are no API keys to manage.
 
 ## What you can do
 
